@@ -1,0 +1,1 @@
+var e={ingresos:`#2f9e6b`,gastos:`#d9663a`,ganancia:`#1f3a33`,leads:`#64748b`,conversiones:`#1f3a33`,grilla:`#ece8df`,eje:`#5c5850`},t={meta:`#2563eb`,google:`#c2700a`,tiktok:`#0e9f8e`,otra:`#9333ea`},n={meta:`Meta Ads`,google:`Google Ads`,tiktok:`TikTok Ads`,otra:`Otra`};export{t as n,n as r,e as t};
